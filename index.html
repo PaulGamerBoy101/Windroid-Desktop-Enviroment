@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fyde Desktop Environment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top bar -->
+<div id="top-bar">
+  <div id="current-window">Desktop</div>
+  <div id="system-tray" onclick="toggleTray()">
+    <span id="clock"></span>
+    <div id="tray-panel">
+      <div class="quick-tile">Wi-Fi</div>
+      <div class="quick-tile">Bluetooth</div>
+      <div class="quick-tile">Brightness</div>
+      <div class="quick-tile">Battery</div>
+    </div>
+  </div>
+</div>
+
+<!-- Dock / Taskbar -->
+<div id="dock"></div>
+
+<!-- Placeholder windows (opened by backend) -->
+<div id="windows-container"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
